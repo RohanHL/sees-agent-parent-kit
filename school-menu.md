@@ -1,31 +1,11 @@
 # Breakfast and lunch menu
 
-Snapshot rendered 2026-11-23 by this repo's weekly menu job, from the district menu site. Menus change: this is a snapshot, not the source. Covers Mon Nov 23 to Fri Dec 11, 2026.
+Snapshot rendered 2026-11-30 by this repo's weekly menu job, from the district menu site. Menus change: this is a snapshot, not the source. Covers Mon Nov 30 to Fri Dec 11, 2026.
 Live menu: https://smusd.yumyummi.com/webapp/san-elijo-elementary/daily/lunch
-
-## Mon Nov 23, 2026
-
-No school: Thanksgiving recess.
-
-## Tue Nov 24, 2026
-
-No school: Thanksgiving recess.
-
-## Wed Nov 25, 2026
-
-No school: Thanksgiving recess.
-
-## Thu Nov 26, 2026
-
-No school: Thanksgiving recess.
-
-## Fri Nov 27, 2026
-
-No school: Thanksgiving recess.
 
 ## Mon Nov 30, 2026
 
-**Breakfast:** Double Chocolate Chip Muffin Top (contains: Dairy, Eggs, Soy, Wheat); Breakfast Quesadilla (Pork)B105 (contains: Sunflower Seeds, Soybean Oil, Sunflower oil, Dairy, Wheat); Appleberry Juice; Fresh Whole Apple; 1% White Milk (contains: Dairy); Fat Free White Milk (contains: Dairy); Lactaid Milk (contains: Dairy).
+**Breakfast:** Double Chocolate Chip Muffin Top (contains: Dairy, Eggs, Soy, Wheat); Breakfast Quesadilla (Pork)B105 (contains: Soybean Oil, Sunflower oil, Dairy, Sunflower Seeds, Wheat); Appleberry Juice; Fresh Whole Apple; 1% White Milk (contains: Dairy); Fat Free White Milk (contains: Dairy); Lactaid Milk (contains: Dairy).
 **Lunch:** Chicken n Waffle (contains: Soy, Wheat); Personal Pan Cheese 517 (contains: Dairy, Wheat); Personal Pan Pepperoni 518 (contains: Dairy, Wheat); Fresh Broccoli; Fresh Grapes; Fresh Whole Apple; cranberries dried; Mango Swirl Vegetable Juice; Whole kernel corn; Fresh Cantaloupe; Celery Sticks; Chocolate Milk Fat Free (contains: Dairy); 1% White Milk (contains: Dairy); Fat Free White Milk (contains: Dairy).
 
 ## Tue Dec 1, 2026
